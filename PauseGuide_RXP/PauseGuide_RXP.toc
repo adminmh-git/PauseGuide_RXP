@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: |cffcc3333Pause|r - No Guide for RestedXP
+## Notes: Adds a "Pause" guide to RestedXP: no waypoint arrow, no map pins, no route lines. Pick it in the RestedXP guide list (Pause > No guide (pause)) or type /rxpause. /rxpause again goes back to the last guide.
+## Author: adminmh-git
+## Version: 1.0.0
+## Dependencies: RXPGuides
+## SavedVariablesPerCharacter: PauseGuide_RXPDB
+
+PauseGuide_RXP.lua
